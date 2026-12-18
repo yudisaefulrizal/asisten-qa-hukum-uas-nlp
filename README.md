@@ -13,8 +13,8 @@
 - `summary_results.csv` & `manual_eval_30_samples.csv`: Rekap metrik otomatis dan 30 sampel evaluasi manual.
 
 ## Menjalankan Aplikasi
-1. Unduh file bobot model terkuantisasi `model-q4_k_m.gguf` (941 MB) melalui Google Drive:
-   - **Link Model GGUF:** `[Isi link Google Drive publik model-q4_k_m.gguf di sini]`
+1. Unduh file bobot model terkuantisasi `model-q4_k_m.gguf` (941 MB) melalui GitHub Releases:
+   - **Link Model GGUF:** https://github.com/yudisaefulrizal/asisten-qa-hukum-uas-nlp/releases/tag/v1.0
    - Letakkan file `model-q4_k_m.gguf` di folder yang sama dengan `Modelfile`.
 2. Pastikan Ollama terpasang dan buat model dari `Modelfile`:
    ```bash
