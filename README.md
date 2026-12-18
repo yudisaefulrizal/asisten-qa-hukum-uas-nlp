@@ -1,0 +1,29 @@
+# Asisten QA Domain Hukum Indonesia - UAS Advanced NLP
+
+- **Nama:** YUDI SAEFUL RIZAL
+- **NIM:** 251012000151
+- **Program Studi:** Teknik Informatika S-2, Universitas Pamulang
+- **Domain:** Hukum Indonesia
+
+## Struktur File
+- `UAS_nlp.ipynb`: Notebook eksperimen lengkap (Seq2Seq RNN/GRU/LSTM + Attention, Transformer Flan-T5, LLM Zero-Shot, QLoRA Qwen2.5-1.5B, Deployment Ollama, dan Evaluasi).
+- `data.csv`: Dataset 1.124 pasang tanya-jawab domain Hukum Indonesia (dibersihkan dari `Azzindani/Indonesian_Legal_QA`).
+- `Modelfile`: Konfigurasi model Ollama (`asisten-hukum`) dari GGUF `Q4_K_M`.
+- `app.py`: Aplikasi web tanya-jawab yang terhubung ke API lokal Ollama.
+- `summary_results.csv` & `manual_eval_30_samples.csv`: Rekap metrik otomatis dan 30 sampel evaluasi manual.
+
+## Menjalankan Aplikasi
+1. Unduh file bobot model terkuantisasi `model-q4_k_m.gguf` (941 MB) melalui Google Drive:
+   - **Link Model GGUF:** `[Isi link Google Drive publik model-q4_k_m.gguf di sini]`
+   - Letakkan file `model-q4_k_m.gguf` di folder yang sama dengan `Modelfile`.
+2. Pastikan Ollama terpasang dan buat model dari `Modelfile`:
+   ```bash
+   ollama serve
+   ollama create asisten-hukum -f Modelfile
+   ```
+2. Install dependensi dan jalankan aplikasi web:
+   ```bash
+   pip install -r requirements.txt
+   python3 app.py
+   ```
+3. Buka `http://localhost:8000` di browser.
