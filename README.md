@@ -16,14 +16,15 @@
 1. Unduh file bobot model terkuantisasi `model-q4_k_m.gguf` (941 MB) melalui GitHub Releases:
    - **Link Model GGUF:** https://github.com/yudisaefulrizal/asisten-qa-hukum-uas-nlp/releases/tag/v1.0
    - Letakkan file `model-q4_k_m.gguf` di folder yang sama dengan `Modelfile`.
-2. Pastikan Ollama terpasang dan buat model dari `Modelfile`:
+2. Pastikan Ollama terpasang, buat model dari `Modelfile`, dan uji via CLI (opsional):
    ```bash
    ollama serve
    ollama create asisten-hukum -f Modelfile
+   ollama run asisten-hukum "Apa yang dimaksud buyback saham?"
    ```
-2. Install dependensi dan jalankan aplikasi web:
+3. Install dependensi dan jalankan aplikasi web:
    ```bash
    pip install -r requirements.txt
    python3 app.py
    ```
-3. Buka `http://localhost:8000` di browser.
+4. Buka `http://localhost:8000` di browser.
